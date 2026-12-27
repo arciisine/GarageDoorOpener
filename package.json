@@ -8,7 +8,7 @@
     "url": "https://github.com/arciisine/GarageDoorOpener/issues"
   },
   "workspaces": [
-    "server/"
+    "server"
   ],
   "repository": {
     "type": "git",
@@ -18,14 +18,14 @@
   "author": "",
   "main": "index.js",
   "devDependencies": {
-    "@travetto/compiler": "^8.0.2",
-    "@travetto/lint": "^8.0.2",
-    "@travetto/pack": "^8.0.1",
-    "@travetto/repo": "^8.0.1",
-    "@travetto/test": "^8.0.2"
+    "@travetto/compiler": "^9.0.0-alpha.4",
+    "@travetto/lint": "^9.0.0-alpha.2",
+    "@travetto/pack": "^9.0.0-alpha.2",
+    "@travetto/repo": "^9.0.0-alpha.3",
+    "@travetto/test": "^9.0.0-alpha.2"
   },
   "dependencies": {
-    "@travetto/cli": "^8.0.2"
+    "@travetto/cli": "^9.0.0-alpha.5"
   },
   "scripts": {
     "test": "trv test",

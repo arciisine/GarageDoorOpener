@@ -4,7 +4,7 @@ import { Cache, type CacheService } from '@travetto/cache';
 import { Inject, Injectable, PostConstruct } from '@travetto/di';
 import { TimeUtil } from '@travetto/runtime';
 
-import type { Garage } from './garage';
+import type { Garage } from './garage.ts';
 
 const STARTUP_DELAY = TimeUtil.fromNow('3s').getTime();
 

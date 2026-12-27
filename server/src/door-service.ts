@@ -25,6 +25,7 @@ export interface DoorDetectionResult {
 export class DoorService {
   static readonly DARK_CLOSED_LUMINANCE_THRESHOLD = 5;
   static readonly DARK_CLOSED_STANDARD_DEVIATION_THRESHOLD = 5;
+  static readonly UNIFORM_PANEL_STANDARD_DEVIATION_THRESHOLD = 45;
 
   @Inject()
   database: firebaseDb.Database;
@@ -135,7 +136,7 @@ export class DoorService {
     }
 
     // 3. Closed Door: Grayscale IR illumination bouncing off a flat, uniform panel
-    if (averageStandardDeviation <= 25) {
+    if (averageStandardDeviation <= DoorService.UNIFORM_PANEL_STANDARD_DEVIATION_THRESHOLD) {
       return {
         isClosed: true,
         reason: 'Uniform grayscale IR panel detected',

@@ -1,0 +1,14 @@
+packages:
+  - server
+publicHoistPattern:
+  - '*'
+includeWorkspaceRoot: true
+nodeLinker: hoisted
+allowBuilds:
+  '@firebase/util': true
+  '@parcel/watcher': true
+  epoll: true
+  fsevents: true
+  protobufjs: true
+minimumReleaseAgeExclude:
+  - '@travetto/*'

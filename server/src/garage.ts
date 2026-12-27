@@ -11,7 +11,7 @@ import type { S3ModelService } from '@travetto/model-s3';
 import { Util } from '@travetto/runtime';
 import { Controller, Post, QueryParam } from '@travetto/web';
 
-import { type DoorService } from './door-service';
+import { type DoorService } from './door-service.ts';
 
 @Controller('/garage')
 export class Garage {
