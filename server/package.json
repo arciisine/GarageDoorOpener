@@ -11,23 +11,23 @@
     "pack": "npx trv pack:zip --no-minify -sm -o 'dist/garage-door-server.zip' -np epoll -np google-auth-library -np node-forge -np sharp web:http"
   },
   "dependencies": {
-    "@travetto/cache": "^9.0.0-alpha.2",
-    "@travetto/cli": "^9.0.0-alpha.5",
-    "@travetto/di": "^9.0.0-alpha.2",
-    "@travetto/image": "^9.0.0-alpha.2",
-    "@travetto/log": "^9.0.0-alpha.2",
-    "@travetto/model-memory": "^9.0.0-alpha.2",
-    "@travetto/model-s3": "^9.0.0-alpha.2",
-    "@travetto/runtime": "^9.0.0-alpha.2",
-    "@travetto/web": "^9.0.0-alpha.2",
-    "@travetto/web-http": "^9.0.0-alpha.2",
+    "@travetto/cache": "^9.0.0-alpha.6",
+    "@travetto/cli": "^9.0.0-alpha.10",
+    "@travetto/di": "^9.0.0-alpha.6",
+    "@travetto/image": "^9.0.0-alpha.6",
+    "@travetto/log": "^9.0.0-alpha.6",
+    "@travetto/model-memory": "^9.0.0-alpha.6",
+    "@travetto/model-s3": "^9.0.0-alpha.6",
+    "@travetto/runtime": "^9.0.0-alpha.6",
+    "@travetto/web": "^9.0.0-alpha.6",
+    "@travetto/web-http": "^9.0.0-alpha.6",
     "firebase": "^12.19.0",
-    "firebase-admin": "^14.5.1",
+    "firebase-admin": "^14.7.0",
     "onoff": "^6.0.3"
   },
   "devDependencies": {
-    "@travetto/compiler": "^9.0.0-alpha.4",
-    "@travetto/pack": "^9.0.0-alpha.2",
-    "@travetto/test": "^9.0.0-alpha.2"
+    "@travetto/compiler": "^9.0.0-alpha.9",
+    "@travetto/pack": "^9.0.0-alpha.6",
+    "@travetto/test": "^9.0.0-alpha.6"
   }
 }

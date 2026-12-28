@@ -1,3 +1,12 @@
 {
-  "extends": "@travetto/transformer/tsconfig.trv.json"
+  "extends": "./node_modules/@travetto/transformer/tsconfig.trv.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./server"
+    }
+  ]
 }

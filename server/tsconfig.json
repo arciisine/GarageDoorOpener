@@ -1,0 +1,19 @@
+{
+  "extends": "../node_modules/@travetto/transformer/tsconfig.trv.json",
+  "compilerOptions": {
+    "composite": true
+  },
+  "include": [
+    "index.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "bin/**/*.ts",
+    "support/**/*.ts",
+    "support/**/*.tsx",
+    "test/**/*.ts",
+    "test/**/*.tsx",
+    "doc/**/*.ts",
+    "doc/**/*.tsx",
+    "DOC.tsx"
+  ]
+}
