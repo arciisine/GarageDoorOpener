@@ -11,3 +11,4 @@ native-bk/
 .trv/
 server/dist/
 server/resources/service-account.json
+tsconfig*.json
