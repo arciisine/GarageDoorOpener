@@ -1,6 +1,8 @@
+import assert from 'node:assert/strict';
+
 import sharp from 'sharp';
 
-import { Suite, Test, TestFixtures, assert } from '@travetto/test';
+import { Suite, Test, TestFixtures } from '@travetto/test';
 
 import { DoorService } from '../src/door-service.ts';
 
@@ -16,9 +18,9 @@ export class DoorServiceTest {
     const detectionResult = await service.inspectImage(sampleImagePath);
 
     assert.strictEqual(detectionResult.isClosed, true);
-    assert.ok(detectionResult.saturationPercentage < 25, 'Saturation should be low for IR mode');
-    assert.ok(detectionResult.meanLuminance > 35, 'Mean luminance should indicate IR reflectance');
-    assert.ok(
+    assert(detectionResult.saturationPercentage < 25, 'Saturation should be low for IR mode');
+    assert(detectionResult.meanLuminance > 35, 'Mean luminance should indicate IR reflectance');
+    assert(
       detectionResult.standardDeviation <= DoorService.UNIFORM_PANEL_STANDARD_DEVIATION_THRESHOLD,
       'Standard deviation should indicate a uniform panel'
     );
@@ -33,9 +35,9 @@ export class DoorServiceTest {
 
     assert.strictEqual(detectionResult.isClosed, true);
     assert.strictEqual(detectionResult.reason, 'Uniform grayscale IR panel detected');
-    assert.lessThan(detectionResult.saturationPercentage, 25, 'Saturation should be low for IR mode');
-    assert.greaterThan(detectionResult.meanLuminance, 35, 'Mean luminance should indicate reflectance');
-    assert.ok(
+    assert(detectionResult.saturationPercentage < 25, 'Saturation should be low for IR mode');
+    assert(detectionResult.meanLuminance > 35, 'Mean luminance should indicate reflectance');
+    assert(
       detectionResult.standardDeviation <= DoorService.UNIFORM_PANEL_STANDARD_DEVIATION_THRESHOLD,
       'Standard deviation should indicate a closed panel even with upgraded lighting'
     );
@@ -49,9 +51,8 @@ export class DoorServiceTest {
     const detectionResult = await service.inspectImage(sampleImagePath);
 
     assert.strictEqual(detectionResult.isClosed, false);
-    assert.greaterThan(
-      detectionResult.standardDeviation,
-      DoorService.UNIFORM_PANEL_STANDARD_DEVIATION_THRESHOLD,
+    assert(
+      detectionResult.standardDeviation > DoorService.UNIFORM_PANEL_STANDARD_DEVIATION_THRESHOLD,
       'Standard deviation should be high due to outdoor scene texture'
     );
   }
@@ -65,7 +66,7 @@ export class DoorServiceTest {
 
     assert.strictEqual(detectionResult.isClosed, false);
     assert.strictEqual(detectionResult.reason, 'Nighttime open void detected (low luminance)');
-    assert.ok(detectionResult.meanLuminance < 35, 'Mean luminance should be low for nighttime open door void');
+    assert(detectionResult.meanLuminance < 35, 'Mean luminance should be low for nighttime open door void');
   }
 
   @Test()
@@ -86,7 +87,7 @@ export class DoorServiceTest {
 
     assert.strictEqual(detectionResult.isClosed, true);
     assert.strictEqual(detectionResult.reason, 'Dark closed garage detected (near-black, low noise)');
-    assert.lessThan(detectionResult.meanLuminance, 5, 'Mean luminance should be near black');
+    assert(detectionResult.meanLuminance < 5, 'Mean luminance should be near black');
     assert.strictEqual(detectionResult.standardDeviation, 0, 'Standard deviation should be 0 for uniform dark image');
   }
 
