@@ -18,14 +18,14 @@
   "author": "",
   "main": "index.js",
   "devDependencies": {
-    "@travetto/compiler": "^9.0.0-alpha.9",
-    "@travetto/lint": "^9.0.0-alpha.6",
-    "@travetto/pack": "^9.0.0-alpha.6",
-    "@travetto/repo": "^9.0.0-alpha.9",
-    "@travetto/test": "^9.0.0-alpha.6"
+    "@travetto/compiler": "^9.0.0-alpha.12",
+    "@travetto/lint": "^9.0.0-alpha.8",
+    "@travetto/pack": "^9.0.0-alpha.8",
+    "@travetto/repo": "^9.0.0-alpha.11",
+    "@travetto/test": "^9.0.0-alpha.8"
   },
   "dependencies": {
-    "@travetto/cli": "^9.0.0-alpha.10"
+    "@travetto/cli": "^9.0.0-alpha.13"
   },
   "scripts": {
     "test": "trv test",
