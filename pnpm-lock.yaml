@@ -9,57 +9,57 @@ importers:
   .:
     dependencies:
       '@travetto/cli':
-        specifier: ^9.0.0-alpha.13
-        version: 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
     devDependencies:
       '@travetto/compiler':
-        specifier: ^9.0.0-alpha.12
-        version: 9.0.0-alpha.12
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1
       '@travetto/lint':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))
       '@travetto/pack':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))
       '@travetto/repo':
-        specifier: ^9.0.0-alpha.11
-        version: 9.0.0-alpha.11(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))
       '@travetto/test':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
 
   server:
     dependencies:
       '@travetto/cache':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
       '@travetto/cli':
-        specifier: ^9.0.0-alpha.13
-        version: 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
       '@travetto/di':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
       '@travetto/image':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@types/node@26.6.12)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@types/node@26.6.12)
       '@travetto/log':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
       '@travetto/model-memory':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
       '@travetto/model-s3':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
       '@travetto/runtime':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1
       '@travetto/web':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
       '@travetto/web-http':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
       firebase:
         specifier: ^12.19.0
         version: 12.19.0
@@ -71,14 +71,14 @@ importers:
         version: 6.0.3
     devDependencies:
       '@travetto/compiler':
-        specifier: ^9.0.0-alpha.12
-        version: 9.0.0-alpha.12
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1
       '@travetto/pack':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))
       '@travetto/test':
-        specifier: ^9.0.0-alpha.8
-        version: 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
+        specifier: ^9.0.0-rc.1
+        version: 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
 
 packages:
 
@@ -1133,76 +1133,76 @@ packages:
     resolution: {integrity: sha512-ZIa7cVLJjL65a9B7n8iQiDTWdFb9vFduXBb+Q4P7qc5JVoyuH2p1JcG2ajR88kbcdsHv3SUFsa0xZymIS5hjcg==}
     engines: {node: '>=18.0.0'}
 
-  '@travetto/cache@9.0.0-alpha.8':
-    resolution: {integrity: sha512-voMvwn/WT4SjpjjZX1epJxsTLN/RXjvj9xjaolDDuyNZz59xRrPQslKFSPgvsfA9az9HjkPi6lYyZwBCbHWyCw==}
+  '@travetto/cache@9.0.0-rc.1':
+    resolution: {integrity: sha512-DnpUTEM84N9113KZI8SPULqUAnVeOP8jeLMI2ykvi4y7q2er/wBTKn/1zNUBooQnfVUmvGELj9zEgs9f4I9CIg==}
     peerDependencies:
-      '@travetto/test': ^9.0.0-alpha.8
-      '@travetto/transformer': ^9.0.0-alpha.11
+      '@travetto/test': ^9.0.0-rc.1
+      '@travetto/transformer': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/test':
         optional: true
       '@travetto/transformer':
         optional: true
 
-  '@travetto/cli@9.0.0-alpha.13':
-    resolution: {integrity: sha512-bWXwQzeYKfPvwzxuhvtqJIW7oQEg56/QVxJV90E1NrHkS/5+unwZAgsS3OAnxvdzZVCWFbCWP51rte/v7fuAMA==}
+  '@travetto/cli@9.0.0-rc.1':
+    resolution: {integrity: sha512-b+DQNIey5K+FxKEQeY6H+WNXQvq4HnnzyGd1yeHF848QD6UiBRbGG8ow9oDCPKNrtKkYyWWSgqwU7xMym1jqlQ==}
     hasBin: true
     peerDependencies:
-      '@travetto/watch': ^9.0.0-alpha.5
+      '@travetto/watch': ^9.0.0-rc.0
     peerDependenciesMeta:
       '@travetto/watch':
         optional: true
 
-  '@travetto/compiler@9.0.0-alpha.12':
-    resolution: {integrity: sha512-rS992xVeonjwf/IuHPMVfsAl6aDnUcBFfmwCVcb68OxRlI3GZmDg90hs4JnYUzf7yHbS5eHuKTwTVx+Mh5krgQ==}
+  '@travetto/compiler@9.0.0-rc.1':
+    resolution: {integrity: sha512-48JdRTjatsIL+AOBYUhFMmevxtBNnZiWVtjS47vEZZRg0aG0A0Kn2TxKHnPxDXgu/QMePclGOxkPa+xNA4Sdig==}
     hasBin: true
 
-  '@travetto/config@9.0.0-alpha.8':
-    resolution: {integrity: sha512-pF64BjDYbOMk8C8jx0LbB9TYmfTQ4ONCvsEy///REX38ExfDTnUAEYxiG1YVBYS6U0hgXP9NAH/CSsnE5YnCbQ==}
+  '@travetto/config@9.0.0-rc.1':
+    resolution: {integrity: sha512-Isu4f7vm5Bp/I51s/j/V5ZYj6QkumI+BGV1L32yTIMFDSB3k5XRZ8r9kfIZvGRyGtOTKL8zLPgqqzer8crXtfg==}
 
-  '@travetto/context@9.0.0-alpha.8':
-    resolution: {integrity: sha512-zK1Su/mecM9xr3jcOzc6K/aOKwrG1hDZA3t7yIiPADt+AU5ULrdBIEAMs9SIYEPQeliIKiy0Io0gjhOpiaWM7g==}
+  '@travetto/context@9.0.0-rc.1':
+    resolution: {integrity: sha512-bSU1fijetlIb57jgXg5xQYPEf7PEV2iNhea+foqYKpQD4zFmz8tu6DLOVYkSJuwVn+EU+X23bfHv6pcAs6hOHA==}
     peerDependencies:
-      '@travetto/test': ^9.0.0-alpha.8
+      '@travetto/test': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/test':
         optional: true
 
-  '@travetto/di@9.0.0-alpha.8':
-    resolution: {integrity: sha512-4YKZzq9FZazEKeHpUbyt0uxW4i5il4g17A8NnH14NGbCwCUtCSBbGSJPDZWH4PHoeRXTyBznlWkHq9OkLo8WIA==}
+  '@travetto/di@9.0.0-rc.1':
+    resolution: {integrity: sha512-HGuc2pFDsUnmTD7Fy4+D0rccWDDOUdl1SOycEjkTedMgK6j9fcQQe3WaIzoAuCuDSHvH4M83GvqeKm7KfsVUww==}
     peerDependencies:
-      '@travetto/test': ^9.0.0-alpha.8
-      '@travetto/transformer': ^9.0.0-alpha.11
+      '@travetto/test': ^9.0.0-rc.1
+      '@travetto/transformer': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/test':
         optional: true
       '@travetto/transformer':
         optional: true
 
-  '@travetto/image@9.0.0-alpha.8':
-    resolution: {integrity: sha512-9rMItWIigae3eDeDsikFV5Zk9+xL6ThFgbG3Wd2uCFRLy6azjZ3ipzURCHCEwA3GsIbwProS6UK8q7a/uK68XA==}
+  '@travetto/image@9.0.0-rc.1':
+    resolution: {integrity: sha512-vsg5nyXSw8JGGfDbbnhAbIYLGItPI1WF+y6+2aKSPEhaMzMh4E7wjUxGxWslTwyr0OKSyr+QgQlF0WakpRRNog==}
 
-  '@travetto/lint@9.0.0-alpha.8':
-    resolution: {integrity: sha512-kBhGSFNx3xVEEblT6jaOT8sRuOAFUpjugYhAg7mwapv2FE4Sz0djlKfwv40x5l8p7FtkMJjmTJ0opK1y7imMiw==}
+  '@travetto/lint@9.0.0-rc.1':
+    resolution: {integrity: sha512-x8EXJ7lTfa3kXa8dmUIr90FsEglhKIktHTt4q9tDaXe6ujZR5df1e7bIzNgVyZ8Hhn9G0DDpqQ6yHfv8p3nGmA==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
+      '@travetto/cli': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
 
-  '@travetto/log@9.0.0-alpha.8':
-    resolution: {integrity: sha512-F6LSZtRgxa+fm401WIa9X9FBg+a1DPoki2mczO5vor+/ygTIn8lW+6UXmo5HVRdMjbD8UXZUBQQ8qGYmjSyn9g==}
+  '@travetto/log@9.0.0-rc.1':
+    resolution: {integrity: sha512-cdzK+RGUnrgJ6S2OT+qdoSDJ7BktM9T+S4IMZSRDWwLSEevXEL1yyUTZ3niQrdIzou6p24G8e6dY1m00reKfPg==}
 
-  '@travetto/manifest@9.0.0-alpha.5':
-    resolution: {integrity: sha512-b38pj/j6+xWRkCa+BN1jFLqDtWO7a78fAwX63091+Ij3PoFaDOO352enHMe2RFQPJDwmKEt+C68/7JRQYimQFw==}
+  '@travetto/manifest@9.0.0-rc.0':
+    resolution: {integrity: sha512-1jQEYUvYkBoJUL/KmKu4K4sRdUpIm0dQuxqvq07HWTMWmw3id0N/c+cMTr+8SJGKski21EIx0Wg793gAjbzFcA==}
     engines: {node: '>=26.12.1'}
 
-  '@travetto/model-indexed@9.0.0-alpha.8':
-    resolution: {integrity: sha512-AGpaBXITG7fYOeF5CZweowWxJB2/uvdD5gGvD15a/NpadNmH4Vl+RH+U3Q7MHzfuztP00jOZawg3PNlYxHeHEA==}
+  '@travetto/model-indexed@9.0.0-rc.1':
+    resolution: {integrity: sha512-GsaFLv4n3mJMyy4MzG//NhyQNRUJ26F79JtReZ8ETnNmZ3IzWcgR5Z+MoMpxZgZXHlS7Maum6PCq9iyy6K/86Q==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
-      '@travetto/doc': ^9.0.0-alpha.8
-      '@travetto/test': ^9.0.0-alpha.8
+      '@travetto/cli': ^9.0.0-rc.1
+      '@travetto/doc': ^9.0.0-rc.1
+      '@travetto/test': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
@@ -1211,31 +1211,31 @@ packages:
       '@travetto/test':
         optional: true
 
-  '@travetto/model-memory@9.0.0-alpha.8':
-    resolution: {integrity: sha512-3z9hfyfTtmKAPLXgTv028wL+q6M5DiLbrK2K0P8ReQseJDQcsv8HRtOYsIILSIgXdgGdehtFp2zsY4G2NYWD+g==}
+  '@travetto/model-memory@9.0.0-rc.1':
+    resolution: {integrity: sha512-WfoXJsXZjl8i4L/XXhQyaa2cQacDgfJhYZBLbxttl62T0XmZ2lYJtQRyV5Oww/XDcZJd0JYmJGsSzT0whsXLqw==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
-      '@travetto/test': ^9.0.0-alpha.8
+      '@travetto/cli': ^9.0.0-rc.1
+      '@travetto/test': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
       '@travetto/test':
         optional: true
 
-  '@travetto/model-s3@9.0.0-alpha.8':
-    resolution: {integrity: sha512-UL6XIINeLZg3vWWDcUlsUZwFvaloFHKCOtzxRpeslxOwFTmk9TBIaJqQ7fkMu5dnPxwppK3+54fm2F807nX68Q==}
+  '@travetto/model-s3@9.0.0-rc.1':
+    resolution: {integrity: sha512-RA9Zgi7zbk0tu3V038TSqpOavDQ8X2m2dUN6lITEHTHhmB3ZKs7uyn+xnSqyu7qftyac3tKVbL1vz//2/8ukQw==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
+      '@travetto/cli': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
 
-  '@travetto/model@9.0.0-alpha.8':
-    resolution: {integrity: sha512-HWL97bvLFCl9+2svbvv8/Vk1/AzZMVWecAMP5g2wH8OSKTfGBAzKHlawcjyixQ6SfAOo2ntNXSDiuQ7v6igPtw==}
+  '@travetto/model@9.0.0-rc.1':
+    resolution: {integrity: sha512-lOzgQrX/CCW/pVy8Sj4F4xw0RWczMB4v5ScM9A0SSYIbKwmtBGeoD1ZhgH6SvgBCel0IJJZf35PWQg5A6YikTg==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
-      '@travetto/doc': ^9.0.0-alpha.8
-      '@travetto/test': ^9.0.0-alpha.8
+      '@travetto/cli': ^9.0.0-rc.1
+      '@travetto/doc': ^9.0.0-rc.1
+      '@travetto/test': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
@@ -1244,37 +1244,37 @@ packages:
       '@travetto/test':
         optional: true
 
-  '@travetto/pack@9.0.0-alpha.8':
-    resolution: {integrity: sha512-qqM8S2SQ0O5YMfywfe6JAzWVOV2dJn6I3UHhVIlSxUqQgpTM2fMFUGGOpIOKWsRAE5X7eAeTELiSi7GaBJH2sg==}
+  '@travetto/pack@9.0.0-rc.1':
+    resolution: {integrity: sha512-xmxkJNiggsvINAB+wL+/UsBptfJbURqrNUpF7FYH9/luRCzdb4h6GEN3TuO0Z0MXpZEfv1COoLo7yvO0joHp9g==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
+      '@travetto/cli': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
 
-  '@travetto/repo@9.0.0-alpha.11':
-    resolution: {integrity: sha512-b6b9EKUu+t7ujj3C6L7lb2UxwJqjzlZOlpBZyfnDc2CVAjEYNLKrOD3QovExSFEQk3ozBeyVmyGKn7atvlZ13w==}
+  '@travetto/repo@9.0.0-rc.1':
+    resolution: {integrity: sha512-E22sfsLaoS3pJ3brnQobzP1vQch9HFJQXrTcwcWsBLyH/pB3VQlFDrto8p8LNwSc/4jQy/MulJcdMIGWqhCA3A==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
+      '@travetto/cli': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
 
-  '@travetto/runtime@9.0.0-alpha.8':
-    resolution: {integrity: sha512-121PBS+dy1LOEKSLsvZO5DS2f0HlscPISATZal2cH5PvWF6/vH4jrqz2dilA7KhhpLvbAXNZLQWhmmYjSz4eFg==}
+  '@travetto/runtime@9.0.0-rc.1':
+    resolution: {integrity: sha512-/u4ZFK+dyvgu+yoE3uM2Tl6iIuz31KS3JzrtDux+aJ9FBnYsTUwAuyW6Y0DL00D2sNeMfvjS9r4Xg01XPgdO3Q==}
 
-  '@travetto/schema@9.0.0-alpha.8':
-    resolution: {integrity: sha512-wcfmhEoebHHuNqPU++YMXoP4mM+U4W0uLjIrtPxgOm55YsH0D5eeMNsmbyb5t0HPwg5MagPd4+z2NVjdu2bLPA==}
+  '@travetto/schema@9.0.0-rc.1':
+    resolution: {integrity: sha512-TisuUmoag6bnDztd7vEvxex1qYgGFOoPdPrO3ui8f868zBk58+GPKzACFsnPSFLsUb/TjGjwEmXX908V8X531A==}
 
-  '@travetto/terminal@9.0.0-alpha.8':
-    resolution: {integrity: sha512-iS1Z+F4zZfaiycs35rsmhMAYt1YoT6gyXItFUPJVQHc9pCnnOYVtRAS4O5XDc/VK0cI1WtJOX2k6t+NtxTze0w==}
+  '@travetto/terminal@9.0.0-rc.1':
+    resolution: {integrity: sha512-6wYZsv5Qqavz5qNvBgx/vqb6dtCKy3g/Flbrq4o3nTn7ZLtjfMzzc0Ho9FOpAp7qEHHTep5V+yZsw1ezU3Idmg==}
 
-  '@travetto/test@9.0.0-alpha.8':
-    resolution: {integrity: sha512-7x6uLhbfJ7ZCbzH2mfkpXP5pMYz3N9jeNfrzTPS5Umka7cMoZWJR+TPCZUmwHhYF3jRX9vUjE0Uw6OqtdBTbIA==}
+  '@travetto/test@9.0.0-rc.1':
+    resolution: {integrity: sha512-bIZPNZP8h9YdphJ8aiPFEKIfwaRhKt6ZDkPtVgzWakKHlmeT9hut+/04hpIpoSVyDuBxh+7P2NJ4xSVB+JKsdQ==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
-      '@travetto/transformer': ^9.0.0-alpha.11
-      '@travetto/watch': ^9.0.0-alpha.5
+      '@travetto/cli': ^9.0.0-rc.1
+      '@travetto/transformer': ^9.0.0-rc.1
+      '@travetto/watch': ^9.0.0-rc.0
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
@@ -1283,30 +1283,30 @@ packages:
       '@travetto/watch':
         optional: true
 
-  '@travetto/transformer@9.0.0-alpha.11':
-    resolution: {integrity: sha512-DDYNUkGHx8v+vuuo1td1eQfyAFS1ihk7V88FSxYjyj5a3IAock+ddoGh1PCpF+HdLNKr+mjeOPGkrxo40+cd2A==}
+  '@travetto/transformer@9.0.0-rc.1':
+    resolution: {integrity: sha512-ecnWGBNJZ/sLr1HXlOhy0n7SrhDLXdd7b+qYImguzo+rFqZ/9c8zdUtiiX/DjrmChSlVO/1u7ScwWeF+0OMeKw==}
     hasBin: true
 
-  '@travetto/watch@9.0.0-alpha.5':
-    resolution: {integrity: sha512-ad+M/OzkYRZkHfL4LVHdGZOPHWGGJ6yRFQQuyd0rCC0ffyGR6vX6ijYrifqdvwM9G1zvXHfelJ9AqkXEop5zgA==}
+  '@travetto/watch@9.0.0-rc.0':
+    resolution: {integrity: sha512-T/Gc88E7uUHgwKcCiduYDvBvGO6gS7zscKg33rU0Xbh12Zh3SyD8BJMKXXtjSa89UL450hV6qGVAVUuVXE1JYQ==}
 
-  '@travetto/web-http@9.0.0-alpha.8':
-    resolution: {integrity: sha512-QITrFTt2HFcg+GA1b/UYrPbY4bBNQnBdXoIEQMB75qgp6Z6Dek7Yq1coxtO0DAo0QAtSNdIC9WiJDVrwCGJB8Q==}
+  '@travetto/web-http@9.0.0-rc.1':
+    resolution: {integrity: sha512-MueWjP5FLIV5qc8vKASPzhKJzrvxmFX2dRgoefhV1QFpfL7/3cvMxCSfWXLmt9JvmBH0hO9s7IqW5z59dE7TGA==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
-      '@travetto/test': ^9.0.0-alpha.8
+      '@travetto/cli': ^9.0.0-rc.1
+      '@travetto/test': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
       '@travetto/test':
         optional: true
 
-  '@travetto/web@9.0.0-alpha.8':
-    resolution: {integrity: sha512-KjvuNFSmOJl68S9abkbJKQuL9zw0SD3Gh1O2yqLaEDjtexZrgA8hjGQ6L0rKXLOzBmznrzCYKHYfX/NmNxy5YQ==}
+  '@travetto/web@9.0.0-rc.1':
+    resolution: {integrity: sha512-fpsjWkBBDnPm6JweM68GhWqWoHyYFtq7nk5ZWaszZyMd3Eozb5bGU8YeDCjxAEN5cuTiIR4BXq+mZ9LH4gATqw==}
     peerDependencies:
-      '@travetto/cli': ^9.0.0-alpha.13
-      '@travetto/test': ^9.0.0-alpha.8
-      '@travetto/transformer': ^9.0.0-alpha.11
+      '@travetto/cli': ^9.0.0-rc.1
+      '@travetto/test': ^9.0.0-rc.1
+      '@travetto/transformer': ^9.0.0-rc.1
     peerDependenciesMeta:
       '@travetto/cli':
         optional: true
@@ -1315,8 +1315,8 @@ packages:
       '@travetto/transformer':
         optional: true
 
-  '@travetto/worker@9.0.0-alpha.8':
-    resolution: {integrity: sha512-o09CTM/8W1HldZnwixS0j64GM1UQ2eYVLuUuQnZrR6s39UluNVu59CFcM+g0Xhpt5F2+aXZ50Fy07VaJNQPVqQ==}
+  '@travetto/worker@9.0.0-rc.1':
+    resolution: {integrity: sha512-tDpbg5FNPG2xWGB3mUdh7qo9GtLyOs9s0vKwwSja82s8z3YYsDJUEhPST18NSgfFnIoDKO1GhAlwHJgVndFCUw==}
 
   '@types/debug@4.1.13':
     resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==}
@@ -2979,89 +2979,89 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@travetto/cache@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/cache@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/model': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/model-indexed': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/model': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/model-indexed': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/transformer': 9.0.0-alpha.11
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
+      '@travetto/transformer': 9.0.0-rc.1
     transitivePeerDependencies:
       - '@travetto/cli'
       - '@travetto/doc'
       - supports-color
 
-  '@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)':
+  '@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)':
     dependencies:
-      '@travetto/manifest': 9.0.0-alpha.5
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
-      '@travetto/terminal': 9.0.0-alpha.8
+      '@travetto/manifest': 9.0.0-rc.0
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
+      '@travetto/terminal': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/watch': 9.0.0-alpha.5
+      '@travetto/watch': 9.0.0-rc.0
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/compiler@9.0.0-alpha.12':
+  '@travetto/compiler@9.0.0-rc.1':
     dependencies:
-      '@travetto/manifest': 9.0.0-alpha.5
-      '@travetto/transformer': 9.0.0-alpha.11
-      '@travetto/watch': 9.0.0-alpha.5
+      '@travetto/manifest': 9.0.0-rc.0
+      '@travetto/transformer': 9.0.0-rc.1
+      '@travetto/watch': 9.0.0-rc.0
       '@types/debug': 4.1.13
       debug: 4.4.3
       typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/config@9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/config@9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
       yaml: 2.9.1
     transitivePeerDependencies:
       - '@travetto/test'
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/context@9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/context@9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/di@9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/di@9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/transformer': 9.0.0-alpha.11
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
+      '@travetto/transformer': 9.0.0-rc.1
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/image@9.0.0-alpha.8(@types/node@26.6.12)':
+  '@travetto/image@9.0.0-rc.1(@types/node@26.6.12)':
     dependencies:
-      '@travetto/runtime': 9.0.0-alpha.8
+      '@travetto/runtime': 9.0.0-rc.1
       sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
 
-  '@travetto/lint@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))':
+  '@travetto/lint@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))':
     dependencies:
-      '@travetto/runtime': 9.0.0-alpha.8
+      '@travetto/runtime': 9.0.0-rc.1
       oxfmt: 0.83.0
       oxlint: 1.100.0
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - '@astrojs/compiler-rs'
       - oxlint-tsgolint
@@ -3069,190 +3069,190 @@ snapshots:
       - svelte
       - vite-plus
 
-  '@travetto/log@9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/log@9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/config': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
-      '@travetto/terminal': 9.0.0-alpha.8
+      '@travetto/config': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
+      '@travetto/terminal': 9.0.0-rc.1
     transitivePeerDependencies:
       - '@travetto/test'
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/manifest@9.0.0-alpha.5':
+  '@travetto/manifest@9.0.0-rc.0':
     dependencies:
       '@types/node': 26.6.12
 
-  '@travetto/model-indexed@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/model-indexed@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/model': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/model': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/model-memory@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/model-memory@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/config': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/model': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/model-indexed': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/config': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/model': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/model-indexed': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - '@travetto/doc'
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/model-s3@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/model-s3@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
       '@aws-sdk/client-s3': 3.1199.0
       '@aws-sdk/credential-provider-ini': 3.974.4
       '@aws-sdk/s3-request-presigner': 3.1199.0
       '@aws-sdk/types': 3.975.3
       '@smithy/node-http-handler': 4.14.2
-      '@travetto/config': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/model': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/config': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/model': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - '@travetto/doc'
       - '@travetto/test'
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/model@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/model@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/config': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/config': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/pack@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))':
+  '@travetto/pack@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))':
     dependencies:
-      '@travetto/manifest': 9.0.0-alpha.5
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
-      '@travetto/terminal': 9.0.0-alpha.8
+      '@travetto/manifest': 9.0.0-rc.0
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
+      '@travetto/terminal': 9.0.0-rc.1
       rolldown: 1.6.0
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/repo@9.0.0-alpha.11(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))':
+  '@travetto/repo@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))':
     dependencies:
-      '@travetto/manifest': 9.0.0-alpha.5
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
-      '@travetto/terminal': 9.0.0-alpha.8
-      '@travetto/worker': 9.0.0-alpha.8
+      '@travetto/manifest': 9.0.0-rc.0
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
+      '@travetto/terminal': 9.0.0-rc.1
+      '@travetto/worker': 9.0.0-rc.1
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/runtime@9.0.0-alpha.8':
+  '@travetto/runtime@9.0.0-rc.1':
     dependencies:
-      '@travetto/manifest': 9.0.0-alpha.5
+      '@travetto/manifest': 9.0.0-rc.0
       '@types/debug': 4.1.13
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/schema@9.0.0-alpha.8':
+  '@travetto/schema@9.0.0-rc.1':
     dependencies:
-      '@travetto/runtime': 9.0.0-alpha.8
+      '@travetto/runtime': 9.0.0-rc.1
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/terminal@9.0.0-alpha.8':
+  '@travetto/terminal@9.0.0-rc.1':
     dependencies:
-      '@travetto/runtime': 9.0.0-alpha.8
+      '@travetto/runtime': 9.0.0-rc.1
       chalk: 6.0.1
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)':
+  '@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)':
     dependencies:
-      '@travetto/manifest': 9.0.0-alpha.5
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
-      '@travetto/terminal': 9.0.0-alpha.8
-      '@travetto/worker': 9.0.0-alpha.8
+      '@travetto/manifest': 9.0.0-rc.0
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
+      '@travetto/terminal': 9.0.0-rc.1
+      '@travetto/worker': 9.0.0-rc.1
       yaml: 2.9.1
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/transformer': 9.0.0-alpha.11
-      '@travetto/watch': 9.0.0-alpha.5
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
+      '@travetto/transformer': 9.0.0-rc.1
+      '@travetto/watch': 9.0.0-rc.0
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/transformer@9.0.0-alpha.11':
+  '@travetto/transformer@9.0.0-rc.1':
     dependencies:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
-      '@travetto/manifest': 9.0.0-alpha.5
+      '@travetto/manifest': 9.0.0-rc.0
       magic-string: 1.5.4
       tslib: 2.9.1
       typescript: 7.1.2
 
-  '@travetto/watch@9.0.0-alpha.5':
+  '@travetto/watch@9.0.0-rc.0':
     dependencies:
       '@parcel/watcher': 2.6.0
-      '@travetto/manifest': 9.0.0-alpha.5
+      '@travetto/manifest': 9.0.0-rc.0
 
-  '@travetto/web-http@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/web-http@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/config': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
-      '@travetto/web': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
+      '@travetto/config': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
+      '@travetto/web': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
     transitivePeerDependencies:
       - '@travetto/transformer'
       - supports-color
 
-  '@travetto/web@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)':
+  '@travetto/web@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)':
     dependencies:
-      '@travetto/config': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/context': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/di': 9.0.0-alpha.8(@travetto/test@9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)
-      '@travetto/manifest': 9.0.0-alpha.5
-      '@travetto/runtime': 9.0.0-alpha.8
-      '@travetto/schema': 9.0.0-alpha.8
+      '@travetto/config': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/context': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/di': 9.0.0-rc.1(@travetto/test@9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)
+      '@travetto/manifest': 9.0.0-rc.0
+      '@travetto/runtime': 9.0.0-rc.1
+      '@travetto/schema': 9.0.0-rc.1
       find-my-way: 9.11.0
     optionalDependencies:
-      '@travetto/cli': 9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/test': 9.0.0-alpha.8(@travetto/cli@9.0.0-alpha.13(@travetto/watch@9.0.0-alpha.5))(@travetto/transformer@9.0.0-alpha.11)(@travetto/watch@9.0.0-alpha.5)
-      '@travetto/transformer': 9.0.0-alpha.11
+      '@travetto/cli': 9.0.0-rc.1(@travetto/watch@9.0.0-rc.0)
+      '@travetto/test': 9.0.0-rc.1(@travetto/cli@9.0.0-rc.1(@travetto/watch@9.0.0-rc.0))(@travetto/transformer@9.0.0-rc.1)(@travetto/watch@9.0.0-rc.0)
+      '@travetto/transformer': 9.0.0-rc.1
     transitivePeerDependencies:
       - supports-color
 
-  '@travetto/worker@9.0.0-alpha.8':
+  '@travetto/worker@9.0.0-rc.1':
     dependencies:
-      '@travetto/runtime': 9.0.0-alpha.8
+      '@travetto/runtime': 9.0.0-rc.1
       generic-pool: 3.9.0
     transitivePeerDependencies:
       - supports-color
